@@ -1,0 +1,26 @@
+* {
+margin: 0;
+padding: 0;
+}
+
+body {
+overflow: hidden;
+}
+
+#canvas {
+display: block;
+border: 1px solid black;
+background-image: url("./pics/background.png");
+background-size: 100% 100%;
+background-repeat: no-repeat;
+background-position: center;
+}
+#scoreboard {
+position: absolute;
+top: 10px;
+left: 10px;
+color: white;
+font-family: Arial, sans-serif;
+font-size: 20px;
+text-shadow: 2px 2px 4px #000000;
+}
